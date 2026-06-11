@@ -1,6 +1,13 @@
 
 <p align="center">
-  <img src="images/banner-github.jpg" alt="Programa Arquiteto Java Avançado" />
+  <a href="https://programa.systemasweb.com.br">
+    <img src="images/banner-github.jpg"
+         alt="Programa Arquiteto Java Avançado" />
+  </a>
+</p>
+
+<p align="center">
+  🎓 <a href="https://programa.systemasweb.com.br">Conheça o Programa Arquiteto Java Avançado</a>
 </p>
 
 # Olá, eu sou Marcelo Ferreira 👋
@@ -26,7 +33,7 @@ Atualmente compartilho essa experiência por meio do **Programa Arquiteto Java A
 
 Uma formação voltada para profissionais experientes que desejam aprofundar seus conhecimentos em arquitetura de software utilizando uma abordagem prática, baseada em uma PoC viva, laboratório arquitetural e tecnologias amplamente adotadas pelo mercado.
 
-🌐 https://programa.systemasweb.com.br
+🎓 <a href="https://programa.systemasweb.com.br">Programa Arquiteto Java Avançado</a>
 
 ## Projetos em destaque
 
