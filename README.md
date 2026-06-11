@@ -5,7 +5,7 @@
 
 # Olá, eu sou Marcelo Ferreira 👋
 
-Sou Arquiteto de Software e fundador da Systemasweb, com mais de 15 anos de experiência no desenvolvimento de sistemas corporativos utilizando Java, Spring Boot, Docker e arquiteturas distribuídas.
+Sou Arquiteto de Software e fundador da Systemasweb, com mais de 17 anos de experiência no desenvolvimento de sistemas corporativos utilizando Java, Spring Boot, Docker e arquiteturas distribuídas.
 
 Ao longo da minha trajetória, participei da construção, evolução e sustentação de soluções reais, atuando desde a implementação até decisões arquiteturais estratégicas.
 
@@ -48,14 +48,16 @@ Biblioteca Vue desenvolvida para acelerar a construção de aplicações corpora
 
 ## Onde me encontrar
 
-🌐 Systemasweb
-https://systemasweb.com.br
 
-🎓 Programa Arquiteto Java Avançado
-https://programa.systemasweb.com.br
+🌐 <a href="https://systemasweb.com.br">Systemasweb</a>
 
-💼 LinkedIn
-https://linkedin.com/in/seu-linkedin
+🎓 <a href="https://programa.systemasweb.com.br">Programa Arquiteto Java Avançado</a>
 
-📧 Contato
-[github@systemasweb.com.br](mailto:github@systemasweb.com.br)
+💼 <a href="https://linkedin.com/in/seu-linkedin">LinkedIn</a>
+
+<p>
+  📧 <strong>Contato</strong><br>
+  <a href="mailto:github@systemasweb.com.br">
+    github@systemasweb.com.br
+  </a>
+</p>
